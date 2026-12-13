@@ -1,0 +1,1 @@
+Average inter-rater variance: 0.2149

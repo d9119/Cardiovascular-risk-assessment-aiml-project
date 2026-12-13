@@ -1,0 +1,2 @@
+McNemar p-value: 0.060370037339928545
+Cohen's Kappa: -0.08

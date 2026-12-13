@@ -1,0 +1,5 @@
+{
+  "image_path": "D:\\archive (1)\\test\\s50014127.jpg",
+  "prompt_used": "You are an AI assistant generating a short radiology-style explanation.\n\nSTRICT RULES:\n- Do NOT invent patient history or findings.\n- Use ONLY the provided predictions and heatmap description.\n- Use cautious clinical language: \"suggests\", \"consistent with\".\n- Mention probabilities explicitly.\n- Keep the explanation 2\u20133 sentences.\n\nPatient:\n- Age: 55\n- Sex: Male\n- View: AP\n\nModel predictions:\n- Cardiomegaly: 0.87\n- Pulmonary Edema: 0.12\n\nHeatmap evidence:\nActivation concentrated over the cardiac silhouette with secondary attention in the left lower lung region.\n\nTASK:\nWrite a concise radiology-style note explaining WHY the model predicted the above findings.",
+  "explanation": "The model predicts cardiomegaly with high confidence (0.87), supported by heatmap activation over the cardiac silhouette, suggesting an enlarged cardiac contour. The low probability of pulmonary edema (0.12) indicates limited supporting evidence for interstitial fluid changes in this image."
+}

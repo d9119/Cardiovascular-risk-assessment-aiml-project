@@ -1,0 +1,25 @@
+AI-Assisted Chest X-ray Interpretation – Usability & Trust Survey
+
+Instructions:
+Please rate each statement on a scale of 1–5.
+1 = Strongly Disagree
+5 = Strongly Agree
+
+1. The AI-generated heatmaps were easy to understand.
+   [1] [2] [3] [4] [5]
+
+2. The textual explanation increased my trust in the AI prediction.
+   [1] [2] [3] [4] [5]
+
+3. AI assistance reduced the time required to interpret the chest X-ray.
+   [1] [2] [3] [4] [5]
+
+4. The AI explanation influenced or changed my diagnostic decision.
+   [1] [2] [3] [4] [5]
+
+5. I would consider using this AI system in routine clinical practice.
+   [1] [2] [3] [4] [5]
+
+Optional Comments:
+_____________________________________________________
+_____________________________________________________

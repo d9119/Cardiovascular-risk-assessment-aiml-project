@@ -1,0 +1,185 @@
+/* ---------------------------
+   Global Layout
+--------------------------- */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f3f6fb;
+  margin: 0;
+  padding: 0;
+  color: #1f2937;
+}
+
+/* ---------------------------
+   Main Container
+--------------------------- */
+.container {
+  max-width: 950px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* ---------------------------
+   Headings & Text
+--------------------------- */
+h1 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #111827;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #111827;
+}
+
+h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 28px;
+  font-size: 14px;
+}
+
+/* ---------------------------
+   Upload Form
+--------------------------- */
+form {
+  margin-bottom: 32px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+input[type="file"] {
+  padding: 6px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+/* ---------------------------
+   Buttons
+--------------------------- */
+button {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+/* ---------------------------
+   Report Animation
+--------------------------- */
+.report {
+  animation: fadeIn 0.35s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------------------------
+   Report Header
+--------------------------- */
+.report h2 {
+  margin-top: 0;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 12px;
+}
+
+/* ---------------------------
+   Sections
+--------------------------- */
+section {
+  background: #f9fafb;
+  padding: 18px;
+  border-radius: 8px;
+  margin-top: 24px;
+  border: 1px solid #e5e7eb;
+}
+
+/* ---------------------------
+   Tables
+--------------------------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  background: #ffffff;
+}
+
+th, td {
+  border: 1px solid #e5e7eb;
+  padding: 12px;
+  font-size: 14px;
+}
+
+th {
+  background: #f3f4f6;
+  font-weight: 600;
+  color: #374151;
+  text-align: left;
+}
+
+td {
+  color: #1f2937;
+}
+
+/* ---------------------------
+   Charts
+--------------------------- */
+canvas {
+  margin-top: 12px;
+  background: #ffffff;
+  border-radius: 6px;
+}
+
+/* ---------------------------
+   PDF Download Button
+--------------------------- */
+.download-btn {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 12px 18px;
+  background: #16a34a;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.download-btn:hover {
+  background: #15803d;
+}
+
+/* ---------------------------
+   Clinical Disclaimer Style
+--------------------------- */
+.disclaimer {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 20px;
+  line-height: 1.5;
+}

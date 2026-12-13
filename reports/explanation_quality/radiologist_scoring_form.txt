@@ -1,0 +1,48 @@
+Radiologist Explanation Quality Scoring Form
+
+Case ID: ___________
+
+Please review the chest X-ray image, AI heatmap overlay, and textual explanation.
+Score each category below.
+
+1. Localization Correctness (0–3)
+   0 = No meaningful overlap with pathology
+   1 = Poor localization
+   2 = Fair localization
+   3 = Excellent localization
+
+   Score: ___
+
+2. Clinical Usefulness (0–3)
+   Does the explanation assist clinical reasoning or diagnosis?
+
+   0 = Not useful
+   1 = Slightly useful
+   2 = Moderately useful
+   3 = Highly useful
+
+   Score: ___
+
+3. Factual Accuracy (0–3)
+   Does the explanation correctly describe image findings without hallucination?
+
+   0 = Incorrect or misleading
+   1 = Minor inaccuracies
+   2 = Mostly accurate
+   3 = Fully accurate
+
+   Score: ___
+
+4. Overall Trust in Explanation (1–5 Likert Scale)
+
+   1 = No trust
+   2 = Low trust
+   3 = Neutral
+   4 = High trust
+   5 = Very high trust
+
+   Score: ___
+
+Optional Comments:
+_____________________________________________________
+_____________________________________________________
